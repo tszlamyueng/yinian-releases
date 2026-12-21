@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>一念 · Single Thought</title>
+        <sparkle:bundleIdentifier>local.capsule.desktop</sparkle:bundleIdentifier>
+        <item>
+            <title>1.5.0</title>
+            <pubDate>Mon, 21 Dec 2026 13:27:47 +0800</pubDate>
+            <link>https://github.com/tszlamyueng/yinian-releases/releases</link>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>一念 1.5.0 测试版</h3><ul><li>新增“检查更新”和自动检查更新。</li><li>更新前保存便签与资料，保存失败时暂停更新。</li><li>一个安装包同时支持 Apple 芯片与 Intel Mac。</li></ul>]]></description>
+            <enclosure url="https://github.com/tszlamyueng/yinian-releases/releases/download/v1.5.0-beta.9/Yinian-1.5.0-build9-universal.zip" length="14203357" type="application/octet-stream" sparkle:edSignature="TosJLjxPF8xQFzVk3E1BVeZe4BW1iTryTw5RYMq4TxLLlKJLmkbBa+FSW6Hp8R5tnYeg7wyHDZu40B4PN5jkCw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: HimtJmpKjUlmQzW52v2IzaGfFYjHurq/+L6eg0zURslNUCpL38dwpehQogsqTkpAohG3WdNhYCcUiqeoP8KiAA==
+length: 1540
+-->
