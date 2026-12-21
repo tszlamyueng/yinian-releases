@@ -6,7 +6,7 @@
 
 ## 下载
 
-前往[版本下载页面](https://github.com/tszlamyueng/yinian-releases/releases)，下载 `Yinian-版本号-build构建号-universal.zip`。同一安装包支持 Apple 芯片与 Intel Mac，需要 macOS 14 或更新版本。
+前往[版本下载页面](https://github.com/tszlamyueng/yinian-releases/releases)，下载 `Yinian-版本号-build构建号-Mac.zip`（普通安装包，解压后附 TXT 安装指南）。`universal.zip` 为软件在线更新归档。同一安装包支持 Apple 芯片与 Intel Mac，需要 macOS 14 或更新版本。
 
 解压后，将“一念 · Single Thought.app”拖到“应用程序”，再从应用程序中打开。当前为测试版，暂未经过 Apple 公证；如果系统阻止打开，可参照 Apple 官方的[安全打开 Mac App 说明](https://support.apple.com/zh-cn/102445)，在确认下载来源后通过系统设置处理。
 
