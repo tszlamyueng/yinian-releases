@@ -5,17 +5,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>一念 · Single Thought</title>
         <sparkle:bundleIdentifier>local.capsule.desktop</sparkle:bundleIdentifier>
         <item>
-            <title>1.6.31</title>
-            <pubDate>Fri, 01 Jan 2027 18:04:04 +0800</pubDate>
+            <title>1.7.0</title>
+            <pubDate>Sun, 03 Jan 2027 03:07:34 +0800</pubDate>
             <link>https://github.com/tszlamyueng/yinian-releases/releases</link>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>1.6.31</sparkle:shortVersionString>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>一念 1.6.31 正式版</h3><ul><li>纸签连续飞出，选中的标签与纸页相连。</li><li>优化圆球收放与窗口布局。</li><li>密码第一格自动聚焦，紧凑解锁面板避让栏位。</li></ul>]]></description>
-            <enclosure url="https://github.com/tszlamyueng/yinian-releases/releases/download/v1.6.31/Yinian-1.6.31-build42-universal.zip" length="14903276" type="application/octet-stream" sparkle:edSignature="hNAnFccfYwFy/jh8Y1LeXbBu1aX3jO92xfREexJT0p5DKw+3L7X+a3RvCboftHGXQKj6zdWJTYPfgYMu54rIBg=="></enclosure>
+            <description><![CDATA[<h2>一念 · Single Thought 1.7.0 正式版</h2>
+<p>写下来，在一念之间。</p>
+<ul>
+<li>新增鼠标语音输入：点击左下角麦克风开始，再点击或按回车结束；原有按住快捷键说话、松开结束的方式保留。</li>
+<li>像输入法一样边说边显示，识别中的文字可实时纠正；停顿后继续说会接在前文后面，修复前文被覆盖的问题。</li>
+<li>收音按钮平滑展开为橙色波形，随声音变化，同时自然推动复制与保存按钮。</li>
+<li>打开、切回便签页或从悬浮小球展开后可直接打字；语音结束后光标回到刚输入文字的末尾，方便续写。</li>
+<li>优化小窗口下的操作栏布局，并保留铁盒开合、纸签连续飞出及圆球收放的交互。</li>
+</ul>
+<p>点击麦克风开始、再点击或按回车结束；按住语音快捷键说话、松开结束。首次使用需要麦克风和语音识别权限，仅使用支持的中文本机识别。</p>
+<p>支持 macOS 14 及以上。更新保留原有本机数据。此版本尚未经过 Apple 公证；首次安装请查看安装指南。</p>
+]]></description>
+            <enclosure url="https://github.com/tszlamyueng/yinian-releases/releases/download/v1.7.0/Yinian-1.7.0-build50-universal.zip" length="14992113" type="application/octet-stream" sparkle:edSignature="Ipe9ukHaXb+cSHd3F8KaC1CiY86+rIZlTxPNKFD8E9M8jJTW3ddrDhsqsvQeEhKsYgS1cWi+OBMyRIZjQOE0BQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9l+/35eVvTY9ZzVbg7StHXbT0AB/vT/AkSqHwHAh4kKkBg58bHoy4MqUgLPZXCLw8wDmKGAAdTwll3fPyPWbDA==
-length: 1526
+edSignature: EsAKTh3+UkBhR3AYa/uOWzGF5ZfA+fcAwhCqvFZV6hrezAQMGLUFDzPR+cQIC96vOctBEetwL99qtnhk7TpyAg==
+length: 2434
 -->
